@@ -4,6 +4,8 @@ A production-quality, fully responsive SaaS admin dashboard built for a Front-En
 
 Built with React 19, TypeScript, Vite, Tailwind CSS v4, and the [DummyJSON](https://dummyjson.com/) Products API.
 
+Live Link: https://alpha-six-murex.vercel.app/login
+
 ---
 
 ## ✨ Features
@@ -151,7 +153,7 @@ git init
 git add .
 git commit -m "Initial commit: Alpha product management dashboard"
 git branch -M main
-git remote add origin https://github.com/<your-username>/alpha.git
+git remote add origin https://github.com/Shyam5806/alpha.git
 git push -u origin main
 ```
 
